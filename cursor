@@ -1,0 +1,96 @@
+ممتاز! سأساعدك في رفع المشروع إلى GitHub. دعني أقوم بإعداد Git repository ورفعه:
+
+```bash
+git init
+```
+دعني أستخدم الأمر الصحيح:
+
+```bash
+git init
+```
+يبدو أن Git غير مثبت أو هناك مشكلة في Terminal. دعني أنشئ ملف `.gitignore` أولاً وأعطيك التعليمات الكاملة:
+
+الآن سأنشئ ملف `package.json` للمشروع:
+
+ممتاز! الآن إليك **الدليل الكامل لرفع المشروع إلى GitHub**:
+
+## 🚀 خطوات رفع المشروع إلى GitHub:
+
+### 1. **إنشاء Repository على GitHub:**
+- اذهب إلى [GitHub.com](https://github.com)
+- اضغط **"New repository"**
+- أدخل اسم المشروع: `cloudflare-pages-project`
+- اختر **Public** أو **Private**
+- **لا** تضع README أو .gitignore (لدينا بالفعل)
+- اضغط **"Create repository"**
+
+### 2. **تثبيت Git (إذا لم يكن مثبت):**
+```bash
+# تحميل Git من: https://git-scm.com/downloads
+# أو استخدم Chocolatey:
+choco install git
+
+# أو استخدم Winget:
+winget install Git.Git
+```
+
+### 3. **إعداد Git في Terminal:**
+```bash
+# تهيئة Git
+git init
+
+# إضافة جميع الملفات
+git add .
+
+# عمل commit أول
+git commit -m "Initial commit: Cloudflare Pages project"
+
+# إضافة remote origin
+git remote add origin https://github.com/YOUR_USERNAME/cloudflare-pages-project.git
+
+# رفع المشروع
+git branch -M main
+git push -u origin main
+```
+
+### 4. **الملفات التي سيتم رفعها:**
+```
+✅ index.html      - الصفحة الرئيسية
+✅ style.css       - ملف التنسيق
+✅ script.js       - ملف JavaScript
+✅ README.md       - دليل المشروع
+✅ _redirects      - ملف إعادة التوجيه
+✅ .gitignore      - ملف تجاهل Git
+✅ package.json    - إعدادات المشروع
+```
+
+### 5. **بعد الرفع إلى GitHub:**
+- اذهب إلى **Cloudflare Dashboard**
+- اختر **Pages** → **Create a project**
+- اختر **Connect to Git**
+- اختر **GitHub** واختر repository
+- اضبط إعدادات البناء (اتركها فارغة)
+- اضغط **Save and Deploy**
+
+## �� إذا واجهت مشاكل مع Git:
+
+### **الطريقة البديلة (Direct Upload):**
+1. اذهب إلى [Cloudflare Dashboard](https://dash.cloudflare.com/)
+2. اختر **Pages** → **Create a project**
+3. اختر **Direct Upload**
+4. اسحب وأفلت جميع الملفات
+5. أدخل اسم المشروع واضغط **Deploy site**
+
+## 📁 هيكل المشروع النهائي:
+```
+cloudflare-pages-project/
+├── index.html          # الصفحة الرئيسية
+├── style.css           # ملف التنسيق
+├── script.js           # ملف JavaScript
+├── README.md           # دليل المشروع
+├── _redirects          # ملف إعادة التوجيه
+├── .gitignore          # ملف تجاهل Git
+└── package.json        # إعدادات المشروع
+```
+
+هل تريد مني مساعدتك في أي خطوة من هذه الخطوات؟ أم تفضل استخدام الطريقة البديلة (Direct Upload)؟
